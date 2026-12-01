@@ -21,7 +21,7 @@ class ArthurUtida:
     def __init__(self):
         self.cargo = "Desenvolvedor de Sistemas"
         self.foco = ["automação", "integrações", "sistemas web"]
-        self.stack = ["python", "javascript", "flask", "sql"]
+        self.stack = ["python", "typescript", "flask", "fastapi", "react", "sql"]
         self.missao = "fazer a tecnologia trabalhar por você"
 
     def resolve(self, processo_manual):
@@ -65,7 +65,7 @@ class ArthurUtida:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,postgres,flask,git,github,linux&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,tailwind,flask,fastapi,postgres,supabase,docker,nginx,kotlin,linux,html,css,git,github&theme=dark&perline=9"/>
 
 </div>
 
@@ -84,10 +84,12 @@ class ArthurUtida:
 </details>
 
 <details>
-<summary><b>🚧 Em que estou trabalhando agora</b></summary>
+<summary><b>🛠️ Como eu trabalho</b></summary>
 <br/>
 
-Sistemas próprios, automações e integrações capazes de transformar operações complexas em processos simples.
+- Desenho a solução antes de codar e cubro o que importa com testes automatizados.
+- Git como ponte entre a máquina local e o servidor, com bancos de teste separados da produção.
+- Opero o que construo em Linux: gerenciamento de processos, tarefas agendadas, backups e investigação de falhas por logs.
 
 </details>
 
@@ -101,11 +103,14 @@ Sistemas próprios, automações e integrações capazes de transformar operaç�
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| **Pipeline de leads** | Recebe webhooks, higieniza contra blocklists e dispara para discador/RCS automaticamente | Python · PostgreSQL · PM2 |
-| **Plataforma de operação** | Painel web com disparos RCS, callbacks e dashboard em React | Flask · React · shadcn/ui |
-| **Gestão de pedidos** | Captura e classifica pedidos de marketplaces (Shopee RPA + Mercado Livre API) | Python · Selenium |
-| **Gerador de moldes** | Gera moldes de adesivos personalizados a partir dos pedidos, com saída em PDF | Python |
-| **RPA de indicações** | Automação desktop com interface gráfica | Python · PySide6 |
+| **Pipeline de leads** | Recebe webhooks, higieniza contra listas de bloqueio e envia a discador e mensageria | Python · PostgreSQL · PM2 |
+| **Painel de operação** | Disparos, metas, alertas, origem das conversões e auditoria de acesso | Flask · React · shadcn/ui |
+| **Robôs de cadastro entre sistemas** | Levam indicações de um portal ao CRM, com fila única por prioridade | Python · Playwright · Docker |
+| **Agente de coleta mobile** | App Android somente leitura, integrado ao painel | Kotlin · API REST |
+| **Base de empresas e busca** | Dezenas de milhões de registros públicos, com atualização automática | FastAPI · PostgreSQL · Supabase self-hosted · React |
+| **Plataforma de atendimento** | Atendimento por mensageria, publicada em servidor próprio | FastAPI · Next.js · PostgreSQL · Docker |
+| **App mobile** *(protótipo)* | Versão para celular, em fase de testes | Expo · React Native · TypeScript |
+| **Gestão de pedidos e moldes** | Captura pedidos de marketplaces e gera moldes personalizados em PDF | Python · Selenium |
 
 <img src="assets/divider.svg" width="100%"/>
 
